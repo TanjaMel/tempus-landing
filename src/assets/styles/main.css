@@ -1,0 +1,31 @@
+/* 1. Подключаем Inter из Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* 2. Подключаем кастомный Lastica */
+@font-face {
+    font-family: 'Lastica';
+    src: url('../fonts/Lastica-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* 3. Глобальные стили страницы */
+html, body, .v-application {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #f4f0fb;
+    /* По умолчанию используем Inter */
+    font-family: 'Inter', sans-serif;
+}
+
+/* 4. Заголовок в Lastica */
+.hero-title {
+    font-family: 'Lastica', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+
