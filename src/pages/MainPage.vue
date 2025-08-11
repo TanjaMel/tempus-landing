@@ -13,9 +13,9 @@ import Team from '@/pages/Team.vue';
 
   <v-container class="main-container pa-0" fluid>
     <div class="content-wrapper">
-      <!-- Заголовок и видео рядом -->
+      <!-- Title & video  -->
       <v-row align="center" justify="space-between" class="about-row">
-        <!-- Текстовая часть (заголовок) -->
+        <!-- Title -->
         <v-col cols="12" md="6" class="d-flex align-end">
           <div>
             <h1 class="hero-title">
@@ -27,7 +27,7 @@ import Team from '@/pages/Team.vue';
           </div>
         </v-col>
 
-        <!-- Видео часть -->
+        <!-- Video -->
         <v-col cols="12" md="6" class="d-flex justify-center">
           <img class="scaled-gif" src="@/assets/animatio2.gif" alt="Animated illustration" />
         </v-col>
@@ -78,7 +78,7 @@ import Team from '@/pages/Team.vue';
 .text-subtitle-1 {
   font-size: 18px;
   font-weight: 400;
-  color: #ffffff; /* Белый текст, для контраста */
+  color: #ffffff;
 
 }
 
@@ -91,7 +91,7 @@ h1.hero-title {
 }
 
 v-row {
-  margin-bottom: 10px; /* Уменьшаем отступ между строками */
+  margin-bottom: 10px;
 }
 
 .scaled-gif {

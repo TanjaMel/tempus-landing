@@ -1,9 +1,9 @@
 <template>
-  <v-container class="about-section pa-0" fluid id="about-us">
+  git init
     <div class="content-wrapper">
       <v-row align="center" justify="space-between" class="about-row">
 
-        <!-- Видео слева -->
+        <!-- Video -->
         <v-col cols="12" md="6" class="d-flex justify-center">
           <video
             class="scaled-video"
@@ -16,7 +16,7 @@
             Your browser does not support the video tag.
           </video>
         </v-col>
-        <!-- Текст справа -->
+        <!-- Text -->
         <v-col cols="12" md="6">
           <h2 class="about-title">WHO WE ARE</h2>
           <p class="about-text">
@@ -33,7 +33,6 @@
         </v-col>
       </v-row>
     </div>
-  </v-container>
 
 
 

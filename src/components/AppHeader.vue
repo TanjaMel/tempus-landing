@@ -13,13 +13,13 @@ const scrollTo = (id) => {
 <template>
   <v-app-bar app flat color="#2c1e4a" class="py-2">
     <v-container class="d-flex justify-space-between align-center">
-      <!-- Логотип и название -->
+      <!-- Logo -->
       <div class="d-flex align-center">
         <img src="@/assets/logo.png" alt="Logo" height="40" class="mr-2" />
         <span class="company-name white--text">TEMPUS</span>
       </div>
 
-      <!-- Навигация -->
+      <!-- Navigation -->
       <div class="d-flex">
         <v-btn @click="scrollTo('about-us')" variant="plain">
           About Us

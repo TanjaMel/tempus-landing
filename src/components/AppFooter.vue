@@ -2,7 +2,7 @@
   <v-footer class="footer-section" padless>
     <v-container class="footer-wrapper" fluid>
       <v-row justify="space-between">
-        <!-- Левая колонка -->
+        <!-- Left colum -->
         <v-col cols="12" md="3" class="footer-block">
           <div class="d-flex align-center">
             <img src="@/assets/logo.png" alt="Logo" height="40" class="mr-2" />
@@ -11,7 +11,7 @@
           <p class="footer-text">Let's automate your success.</p>
         </v-col>
 
-        <!-- Вторая колонка -->
+        <!-- Second colum -->
         <v-col cols="12" md="3" class="footer-block">
           <h4 class="footer-subtitle">Navigation</h4>
           <ul class="footer-links">
@@ -22,7 +22,7 @@
         </v-col>
 
 
-        <!-- Третья колонка -->
+        <!-- Third colum -->
         <v-col cols="12" md="3" class="footer-block">
           <h4 class="footer-subtitle">Navigation</h4>
           <ul class="footer-links">
@@ -35,7 +35,7 @@
 
 
 
-        <!-- Правая колонка -->
+        <!-- Right colum -->
         <v-col cols="12" md="3" class="footer-block">
           <h4 class="footer-subtitle">Contact</h4>
           <p class="footer-text">Email: hello@tempus.com</p>

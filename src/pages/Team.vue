@@ -4,7 +4,7 @@
       <h2 class="section-title">Meet Our Team</h2>
 
       <v-row>
-        <!-- Роман -->
+        <!-- Roman -->
         <v-col cols="12" md="4" class="text-center">
           <v-img
             src="@/assets/roma.jpg"
@@ -15,7 +15,7 @@
             <v-card-title class="justify-center">
               <span class="team-member-name">Roman</span>
             </v-card-title>
-            <v-card-subtitle class="text-center">Developer</v-card-subtitle>
+            <v-card-subtitle class="text-center">Project manager</v-card-subtitle>
             <v-card-text>
               <p><strong>Phone:</strong> +358 123 456 789</p>
               <p><strong>Email:</strong> roman@tempus.com</p>
@@ -23,7 +23,7 @@
           </v-card>
         </v-col>
 
-        <!-- Татьяна -->
+        <!-- Tatyana -->
         <v-col cols="12" md="4" class="text-center">
           <v-img
             src="@/assets/tanja.jpg"
@@ -34,7 +34,7 @@
             <v-card-title class="justify-center">
               <span class="team-member-name">Tanja</span>
             </v-card-title>
-            <v-card-subtitle class="text-center">Project Manager</v-card-subtitle>
+            <v-card-subtitle class="text-center">Developer</v-card-subtitle>
             <v-card-text>
               <p><strong>Phone:</strong> +358 987 654 321</p>
               <p><strong>Email:</strong> tatyana@tempus.com</p>
@@ -42,7 +42,7 @@
           </v-card>
         </v-col>
 
-        <!-- Елизавета -->
+        <!-- Liza -->
         <v-col cols="12" md="4" class="text-center">
           <v-img
             src="@/assets/liza.jpg"
@@ -89,7 +89,7 @@
   margin-bottom: 60px;
   text-align: center;
 
-  color: #000000; /* Белый текст, для контраста */
+  color: #000000;
 
 
 
@@ -136,8 +136,4 @@
   margin: 8px 0;
 }
 
-.team-member-avatar {
-  border-radius: 50%; /* Круглая форма */
-  border: 2px solid #d73cbe; /* Рамка вокруг фотографии */
-}
 </style>
