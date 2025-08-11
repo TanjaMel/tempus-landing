@@ -1,5 +1,5 @@
 <template>
-  git init
+
     <div class="content-wrapper">
       <v-row align="center" justify="space-between" class="about-row">
 

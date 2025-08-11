@@ -4,21 +4,21 @@
       <h2 class="section-title">Meet Our Team</h2>
 
       <v-row>
-        <!-- Roman -->
+        <!-- Liza -->
         <v-col cols="12" md="4" class="text-center">
           <v-img
-            src="@/assets/roma.jpg"
-            alt="Роман"
+            src="@/assets/liza.jpg"
+            alt="Елизавета"
             class="team-member-avatar-large"
           ></v-img>
           <v-card class="team-member-card">
             <v-card-title class="justify-center">
-              <span class="team-member-name">Roman</span>
+              <span class="team-member-name">Liza</span>
             </v-card-title>
-            <v-card-subtitle class="text-center">Project manager</v-card-subtitle>
+            <v-card-subtitle class="text-center">Designer</v-card-subtitle>
             <v-card-text>
-              <p><strong>Phone:</strong> +358 123 456 789</p>
-              <p><strong>Email:</strong> roman@tempus.com</p>
+              <p><strong>Phone:</strong> +358 654 321 987</p>
+              <p><strong>Email:</strong> elizaveta@tempus.com</p>
             </v-card-text>
           </v-card>
         </v-col>
