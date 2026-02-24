@@ -1,14 +1,11 @@
 <script setup>
-
-import './assets/styles/main.css'
-
+import '@/assets/styles/main.css' /* или удали, если уже импортируешь стили в main.js */
 </script>
 
-
 <template>
-  <v-app class="main-bg">
+  <div class="app main-bg">
     <router-view />
-  </v-app>
+  </div>
 </template>
 
 <style>

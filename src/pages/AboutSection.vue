@@ -1,90 +1,125 @@
 <template>
-
-    <div class="content-wrapper">
-      <v-row align="center" justify="space-between" class="about-row">
-
+  <section class="about">
+    <div class="wrap">
+      <div class="grid">
         <!-- Video -->
-        <v-col cols="12" md="6" class="d-flex justify-center">
-          <video
-            class="scaled-video"
-            autoplay
-            loop
-            muted
-            playsinline
-          >
+        <div class="media">
+          <video class="video" autoplay loop muted playsinline>
             <source src="@/assets/animatio5.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
-        </v-col>
+        </div>
+
         <!-- Text -->
-        <v-col cols="12" md="6">
-          <h2 class="about-title">WHO WE ARE</h2>
-          <p class="about-text">
+        <div class="copy">
+          <h2 class="title">Who we are</h2>
+
+          <p class="text">
             We are Tempus — a team that helps businesses stay one step ahead with smart chatbot solutions.
-            <br /><br />
+          </p>
+
+          <p class="text">
             Our mission is to automate communication, speed up processes, and turn every customer interaction into results.
             We build custom solutions that work 24/7, boost sales, improve support, and save valuable resources.
-            <br /><br />
-            Our bots are more than tools — they are digital team members who understand your business and speak your customers’ language.
-            <br /><br />
-            <strong>Tempus — when time works for you.</strong>
           </p>
-          <p class="about-signature">— Team</p>
-        </v-col>
-      </v-row>
+
+          <p class="text">
+            Our bots are more than tools — they are digital team members who understand your business and speak your customers’ language.
+          </p>
+
+          <p class="highlight"><strong>Tempus — when time works for you.</strong></p>
+
+          <p class="signature">— Team</p>
+        </div>
+      </div>
     </div>
-
-
-
+  </section>
 </template>
 
 <style scoped>
-.content-wrapper {
+.about {
+  background: #ffffff;
+  color: #111827;
+}
+
+.wrap {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 32px 16px;
+  padding: 72px 24px;
 }
 
-.about-section {
-  background-color: #ffffff;
-  color: #2c1e4a;
-  padding-top: 60px;
-  padding-bottom: 60px;
-  margin: 0 auto;
-  height: 600px; /* Задаём фиксированную высоту для всей секции */
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
 }
 
-.about-title {
-  font-family: 'Lastica', sans-serif;
-  font-size: 42px;
+/* Video */
+.media {
+  display: flex;
+  justify-content: center;
+}
+
+.video {
+  width: min(420px, 100%);
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(215, 60, 190, 0.18);
+  outline: 1px solid rgba(17, 24, 39, 0.08);
+}
+
+/* Text */
+.copy {
+  max-width: 560px;
+}
+
+.title {
+  font-family: "Lastica", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-size: 40px;
   font-weight: 300;
   text-transform: uppercase;
-
-  margin-bottom: 60px;
-  color: #000000; /* Белый текст, для контраста */
-
-
+  letter-spacing: 0.04em;
+  margin: 0 0 18px;
+  color: #000;
 }
 
-.about-text {
-  text-transform: capitalize;
+.text {
+  margin: 0 0 14px;
   font-size: 16px;
-  line-height: 1.6;
-
+  line-height: 1.8;
+  color: rgba(17, 24, 39, 0.78);
 }
 
-.about-signature {
-  text-transform: capitalize;
-  margin-top: 20px;
-  font-weight: bold;
+.highlight {
+  margin: 18px 0 0;
   font-size: 16px;
+  line-height: 1.8;
+  color: rgba(17, 24, 39, 0.9);
+}
+
+.signature {
+  margin-top: 14px;
+  font-weight: 700;
   color: #d73cbe;
 }
 
-.scaled-video {
-  max-width: 250px;
-  width: 100%;
-  border-radius: 4px;
-  box-shadow: 0 0 20px 5px rgba(215, 60, 190, 0.6); /* пример с розовой подсветкой */
+/* Responsive */
+@media (max-width: 900px) {
+  .wrap {
+    padding: 56px 16px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .copy {
+    max-width: 100%;
+  }
+
+  .title {
+    font-size: 30px;
+  }
 }
 </style>

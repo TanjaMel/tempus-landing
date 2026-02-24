@@ -1,114 +1,154 @@
+<script setup>
+import logo from '@/assets/logo.png'
+
+const year = new Date().getFullYear()
+
+const scrollTo = (id) => {
+  const el = document.getElementById(id)
+  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
+</script>
+
 <template>
-  <v-footer class="footer-section" padless>
-    <v-container class="footer-wrapper" fluid>
-      <v-row justify="space-between">
-        <!-- Left colum -->
-        <v-col cols="12" md="3" class="footer-block">
-          <div class="d-flex align-center">
-            <img src="@/assets/logo.png" alt="Logo" height="40" class="mr-2" />
-            <span class="company-name white--text">TEMPUS</span>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="grid">
+        <!-- Brand -->
+        <div class="block">
+          <div class="brand">
+            <img :src="logo" alt="Tempus logo" class="logo" />
+            <span class="name">TEMPUS</span>
           </div>
-          <p class="footer-text">Let's automate your success.</p>
-        </v-col>
+          <p class="text">Let’s automate your success.</p>
+        </div>
 
-        <!-- Second colum -->
-        <v-col cols="12" md="3" class="footer-block">
-          <h4 class="footer-subtitle">Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
+        <!-- Navigation -->
+        <div class="block">
+          <h4 class="subtitle">Navigation</h4>
+          <ul class="links">
+            <li><button class="link" type="button" @click="scrollTo('about-us')">About</button></li>
+            <li><button class="link" type="button" @click="scrollTo('features')">Features</button></li>
+            <li><button class="link" type="button" @click="scrollTo('services')">Services</button></li>
+            <li><button class="link" type="button" @click="scrollTo('why-us')">Why us</button></li>
+            <li><button class="link" type="button" @click="scrollTo('contact-us')">Contact</button></li>
+            <li><button class="link" type="button" @click="scrollTo('team')">Team</button></li>
           </ul>
-        </v-col>
+        </div>
 
+        <!-- Contact -->
+        <div class="block">
+          <h4 class="subtitle">Contact</h4>
+          <p class="text">Email: hello@tempus.com</p>
+          <p class="text">Phone: +123 456 7890</p>
+        </div>
+      </div>
 
-        <!-- Third colum -->
-        <v-col cols="12" md="3" class="footer-block">
-          <h4 class="footer-subtitle">Navigation</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </v-col>
+      <div class="rule" />
 
-
-
-
-        <!-- Right colum -->
-        <v-col cols="12" md="3" class="footer-block">
-          <h4 class="footer-subtitle">Contact</h4>
-          <p class="footer-text">Email: hello@tempus.com</p>
-          <p class="footer-text">Phone: +123 456 7890</p>
-        </v-col>
-      </v-row>
-
-      <v-divider class="my-4" />
-      <v-row justify="center">
-        <p class="footer-bottom">© {{ new Date().getFullYear() }} Tempus. All rights reserved.</p>
-      </v-row>
-    </v-container>
-  </v-footer>
+      <p class="bottom">© {{ year }} Tempus. All rights reserved.</p>
+    </div>
+  </footer>
 </template>
 
 <style scoped>
-.footer-section {
-  background-color: #2c1e4a;
+.footer {
+  background: #2c1e4a;
   color: #ffffff;
-  padding-top: 40px;
-  padding-bottom: 20px;
 }
 
-.footer-wrapper {
+.wrap {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 16px;
+  padding: 44px 24px 22px;
 }
 
-.footer-block {
-  margin-bottom: 24px;
+.grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 28px;
+  align-items: start;
 }
 
-.footer-title {
-  font-size: 24px;
+.block {
+  min-width: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.name {
+  font-family: "Lastica", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
   font-weight: 600;
-  margin-bottom: 8px;
 }
 
-.footer-subtitle {
+.subtitle {
   color: #d73cbe;
-  font-size: 18px;
-  font-weight: 500;
-  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0 0 10px;
 }
 
-.footer-text {
+.text {
   font-size: 14px;
-  line-height: 1.6;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.78);
+  margin: 0 0 8px;
 }
 
-.footer-links {
+.links {
   list-style: none;
   padding: 0;
   margin: 0;
+  display: grid;
+  gap: 6px;
 }
 
-.footer-links li {
-  margin-bottom: 6px;
+.link {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  transition: color 0.15s ease;
 }
 
-.footer-links a {
+.link:hover {
   color: #ffffff;
-  text-decoration: none;
-  transition: color 0.3s;
 }
 
-.footer-links a:hover {
-  color: #c5bce2;
+.rule {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.12);
+  margin: 22px 0 14px;
 }
 
-.footer-bottom {
+.bottom {
+  margin: 0;
+  text-align: center;
   font-size: 13px;
-  color: #b0a9cf;
+  color: rgba(255, 255, 255, 0.60);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
 }
 </style>

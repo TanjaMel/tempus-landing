@@ -1,74 +1,117 @@
 <template>
-  <v-container class="company-info-section pa-0" fluid>
-    <div class="content-wrapper">
-      <v-divider class="mb-10" />
-      <!-- Заголовок блока "Company Information" -->
-      <v-row>
-        <v-col cols="12">
-          <h1 class="section-title">Company Information</h1>
-        </v-col>
-      </v-row>
+  <section class="company-info">
+    <div class="wrap">
+      <div class="rule" />
 
-      <!-- Раздел History и Culture по горизонтали -->
-      <v-row align="center" justify="space-between">
-        <v-col cols="12" md="6" class="pa-4">
-          <h2 class="subsection-title">History</h2>
-          <p class="subsection-text">
-            Use this space to talk about your company's history, background, mission, or vision. Talk about your philosophy and how it affected your company's trajectory. Remember to keep it engaging, concise, and inclusive.
+      <header class="header">
+        <h1 class="title">Company Information</h1>
+      </header>
+
+      <div class="grid">
+        <article class="card">
+          <h2 class="card-title">History</h2>
+          <p class="text">
+            Use this space to talk about your company's history, background, mission, or vision.
+            Talk about your philosophy and how it affected your company's trajectory. Keep it engaging,
+            concise, and inclusive.
           </p>
-        </v-col>
+        </article>
 
-        <v-col cols="12" md="6" class="pa-4">
-          <h2 class="subsection-title">Culture</h2>
-          <p class="subsection-text">
-            Talk about your philosophy and how it affected your company's trajectory. Remember to keep it engaging, concise, and inclusive. Use this space to talk about your company's history, background, mission, or vision. Talk about your philosophy and how it affected your company's trajectory.
+        <article class="card">
+          <h2 class="card-title">Culture</h2>
+          <p class="text">
+            Talk about your philosophy and how it affected your company's trajectory. Keep it engaging,
+            concise, and inclusive. Use this space to talk about your company's history, background, mission,
+            or vision and how it shaped the way you work.
           </p>
-        </v-col>
-      </v-row>
-      <v-divider class="mt-10" />
+        </article>
+      </div>
 
+      <div class="rule" />
     </div>
-
-
-  </v-container>
+  </section>
 </template>
 
 <style scoped>
-.company-info-section {
-  background-color: #ffffff;
-  color: #2c1e4a;
-
+.company-info {
+  background: #ffffff;
+  color: #111827;
 }
 
-.content-wrapper {
+.wrap {
   max-width: 1200px;
   margin: 0 auto;
+  padding: 72px 24px;
 }
 
-.section-title {
-  font-family: 'Lastica';
-  font-size: 42px;
+.rule {
+  height: 1px;
+  background: rgba(17, 24, 39, 0.12);
+  margin: 0 0 48px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.title {
+  font-family: "Lastica", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-size: 44px;
   font-weight: 300;
   text-transform: uppercase;
-
-  text-align: center ;
-  margin-bottom: 60px;
-  color: #000000; /* Белый текст, для контраста */
-
+  letter-spacing: 0.04em;
+  margin: 0;
+  color: #000;
 }
-.subsection-title {
-  font-size: 24px;
-  font-weight: 400;
-  color: #d73cbe;
 
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.card {
+  padding: 28px;
+  border: 1px solid rgba(17, 24, 39, 0.12);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(17, 24, 39, 0.06);
+}
+
+.card-title {
+  margin: 0 0 10px;
+  font-size: 22px;
+  font-weight: 600;
   text-transform: uppercase;
-  margin-bottom: 10px;
+  letter-spacing: 0.06em;
+  color: #d73cbe;
 }
 
-.subsection-text {
+.text {
+  margin: 0;
   font-size: 16px;
-  font-weight: 400;
-  line-height: 1.5;
+  line-height: 1.8;
+  color: rgba(17, 24, 39, 0.78);
 }
 
+/* bottom divider */
+.rule:last-of-type {
+  margin: 48px 0 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .wrap {
+    padding: 56px 16px;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
 </style>

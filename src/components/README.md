@@ -1,35 +1,19 @@
-# Components
+# Tempus Landing
 
-Vue template files in this folder are automatically imported.
+Landing page for **Tempus** built with **Vue 3 + Vite**.
 
-## 🚀 Usage
+## Preview
+![Preview](./public/preview.png)
 
-Importing is handled by [unplugin-vue-components](https://github.com/unplugin/unplugin-vue-components). This plugin automatically imports `.vue` files created in the `src/components` directory, and registers them as global components. This means that you can use any component in your application without having to manually import it.
+## Tech stack
+- Vue 3
+- Vite
+- Vue Router
+- Vuelidate (contact form validation)
 
-The following example assumes a component located at `src/components/MyComponent.vue`:
+## Getting started
 
-```vue
-<template>
-  <div>
-    <MyComponent />
-  </div>
-</template>
+Install dependencies:
 
-<script lang="ts" setup>
-  //
-</script>
-```
-
-When your template is rendered, the component's import will automatically be inlined, which renders to this:
-
-```vue
-<template>
-  <div>
-    <MyComponent />
-  </div>
-</template>
-
-<script lang="ts" setup>
-  import MyComponent from '@/components/MyComponent.vue'
-</script>
-```
+```bash
+npm install
